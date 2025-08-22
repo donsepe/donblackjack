@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
+/* Reset + Base Styling */
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  background-image: url('gradient bgd.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #FFFDD0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  text-align: center;
+}
+
+/* Headings */
+h1 {
+  text-shadow: gold 2px 2px 4px, black 1px 1px 2px;
+  font-size: 6rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  margin-top: -300px; /* Adjusted for better visibility */
+  color: black;
+}
+
+h2 {
+  font-size: 2.5rem;
+  font-weight: 600;
+  margin: 0 0 2rem 0;
+  color: whitesmoke; 
+  text-shadow: black 2px 2px 4px;
+}
+
+/* Button Styles */
+button {
+  padding: 12px 24px;
+  margin: 10px;
+  background-color: rgba(20, 30, 48, 0.9);
+  color: #ffffff;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+button:hover {
+  background-color: rgba(30, 50, 70, 1);
+  transform: scale(1.05);
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+/* Translucent Overlay Box */
+.overlay {
+  background-color: rgba(0, 0, 0, 0.9); /* Translucent black */
+  padding: 30px 20px;
+  border-radius: 12px;
+  max-width: 400px;
+  width: 90%;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* Save Entries Text */
+#save-El {
+  margin-top: 20px;
+  color: #eee;
+  font-size: 1.1rem;
+}
+
+/* Footer Text */
+#bottom-text {
+  position: fixed; /* Sticks to bottom regardless of scrolling */
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.85);
+  padding: 10px 0;
+  background-color: rgba(0, 0, 0, 0.4); /* semi-transparent background */
+  backdrop-filter: blur(4px); /* subtle glass effect */
+}
+
+.error-msg {
+  color: red;
+  font-weight: normal;
+  margin-top: 10px;
+}
+
+p {
+  text-shadow: 4px 4px 4px rgba(0, 0, 0, 0.8);
+  color: brown;
+}
+
+#player-el {
+  color: white;
+  text-shadow: 2px 2px 4px goldenrod;
+  font-size: 2rem;
